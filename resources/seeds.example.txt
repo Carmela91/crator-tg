@@ -1,0 +1,5 @@
+# CRATOR-TG example seeds (public channels for smoke tests)
+# Copy to seeds.txt and replace with your research seed list.
+# One @username or t.me/name per line.
+
+@telegram

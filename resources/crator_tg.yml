@@ -1,0 +1,29 @@
+# CRATOR-TG configuration — Pipeline B (Live Telegram Discovery)
+
+project_name: crator-tg-run
+data_directory: data
+
+# Multi-seed BFS limits (mirrors Multiseeds crawler.*)
+collector:
+  depth: 2
+  max_channels: 50
+  max_messages_per_channel: 100
+  max_time: 3600          # seconds
+  wait_request: 1.0       # seconds between API calls
+  public_only: true       # ethical default: skip private / invite-only
+
+# Telethon session (override via env: TG_API_ID, TG_API_HASH, TG_SESSION)
+telegram:
+  api_id: null            # set in .env preferred
+  api_hash: null
+  session_name: crator_tg_session
+  session_dir: resources/sessions
+  # optional: socks5://127.0.0.1:9050 for Tor
+  proxy: null
+
+# Graph export formats
+export:
+  csv: true
+  json: true
+  gexf: true
+  graphml: true

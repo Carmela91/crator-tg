@@ -1,0 +1,36 @@
+# Secrets & sessions
+resources/.env
+resources/sessions/
+*.session
+*.session-journal
+.env
+
+# Active / extracted seed lists (sensitive OSINT targets stay local)
+resources/seeds.txt
+resources/seeds_from_*.txt
+resources/seeds_from_*.csv
+resources/seeds_from_*.json
+resources/seeds_bridged.txt
+resources/seeds_merged_sources.txt
+resources/_tme_files_raw.txt
+
+# Runtime outputs
+data/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tooling
+.tools/

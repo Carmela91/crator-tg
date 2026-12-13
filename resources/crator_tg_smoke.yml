@@ -1,0 +1,24 @@
+# Smoke / dry-run friendly limits
+project_name: crator-tg-smoke
+data_directory: data
+
+collector:
+  depth: 2
+  max_channels: 10
+  max_messages_per_channel: 20
+  max_time: 300
+  wait_request: 0.1
+  public_only: true
+
+telegram:
+  api_id: null
+  api_hash: null
+  session_name: crator_tg_session
+  session_dir: resources/sessions
+  proxy: null
+
+export:
+  csv: true
+  json: true
+  gexf: true
+  graphml: true
